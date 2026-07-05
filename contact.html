@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Inclusign</title>
+<meta name="description" content="Demandez un interprète, un sous-titreur ou une formation auprès d'Inclusign.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><span class="dot" aria-hidden="true"></span>Inclusign</a>
+    <button class="nav-toggle" aria-label="Afficher le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+      <li><a class="btn btn-outline" href="contact.html">Réserver un interprète</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero reveal">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h1>Dites-nous ce<br>qu'il vous faut.</h1>
+      <p class="lede">Pour toute urgence, appelez directement ou lancez une session d'interprétation vidéo — n'attendez pas le formulaire ci-dessous.</p>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="wrap">
+      <div class="contact-info">
+        <div class="card">
+          <b>Urgence / vidéo à distance</b>
+          <p>Disponible 24 heures sur 24. Appelez le numéro ci-dessous et demandez l'interprétation vidéo à la demande.</p>
+          <p><a href="tel:+18005550142" style="color:var(--navy-deep); font-weight:600;">1-800-555-0142</a></p>
+        </div>
+        <div class="card">
+          <b>Réservation générale</b>
+          <p>Pour toute demande d'interprétation sur place, de sous-titrage ou de formation avec un délai de préavis.</p>
+          <p><a href="mailto:booking@inclusign.example" style="color:var(--navy-deep); font-weight:600;">booking@inclusign.example</a></p>
+        </div>
+        <div class="card">
+          <b>Horaires du bureau</b>
+          <p>Du lundi au vendredi, 8 h–18 h. Appels vidéo et échanges par écrit bienvenus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Formulaire de demande</p>
+        <h2>Réservez un service.</h2>
+      </div>
+
+      <p class="form-note">Ce formulaire est une démonstration fonctionnelle — les envois ne sont pas encore transmis. Reliez-le à votre système de réservation ou à votre messagerie avant la mise en ligne.</p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Nom complet</label>
+            <input id="name" name="name" type="text" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="org">Organisation (facultatif)</label>
+            <input id="org" name="org" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="service">Service souhaité</label>
+            <select id="service" name="service" required>
+              <option value="">Choisissez une option</option>
+              <option value="onsite">Interprétation LSF sur place</option>
+              <option value="vri">Interprétation vidéo à distance</option>
+              <option value="captioning">Sous-titrage en direct</option>
+              <option value="training">Formation à l'accessibilité</option>
+              <option value="other">Je ne sais pas encore</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="details">Décrivez le contexte</label>
+            <textarea id="details" name="details" placeholder="Date, lieu ou plateforme, et toute information utile à l'interprète à l'avance." required></textarea>
+          </div>
+        </div>
+        <button class="btn btn-primary" type="submit">Envoyer la demande</button>
+        <div id="form-success" class="form-success" role="status" tabindex="-1">
+          Demande reçue. Sur une version en ligne de ce site, notre équipe reviendrait vers vous sous une heure ouvrée.
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html" style="color:var(--paper)"><span class="dot" aria-hidden="true"></span>Inclusign</a>
+        <p style="margin-top:14px; max-width:32ch;">Des services d'accessibilité pour les communautés sourdes et malentendantes — interprétation, sous-titrage et formation.</p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#onsite">Interprétation sur place</a></li>
+          <li><a href="services.html#vri">Interprétation à distance</a></li>
+          <li><a href="services.html#captioning">Sous-titrage en direct</a></li>
+          <li><a href="services.html#training">Formation à l'accessibilité</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@inclusign.example">hello@inclusign.example</a></li>
+          <li><a href="tel:+18005550142">1-800-555-0142</a></li>
+          <li>Interprétation vidéo disponible 24 h/24</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Inclusign. Site de démonstration à but illustratif.</span>
+      <span>Conçu pour l'accessibilité : lien d'évitement, focus visible, mouvement réduit respecté.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
